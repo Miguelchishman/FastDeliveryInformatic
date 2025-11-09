@@ -1,0 +1,2 @@
+2;Bob;Roteador TP-Link,299.90|Mochila para Notebook,189.90;489.80
+3;Pedrinho;Caixa de Som JBL,699.90|Impressora HP,499.90;1199.80

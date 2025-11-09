@@ -1,0 +1,5 @@
+Bob123;Notebook Dell;3.0
+Bob123;Mochila para Notebook;5.0
+Bob123;Tablet Lenovo;3.0
+Kleber;Pendrive SanDisk;2.0
+Pedrao;Roteador TP-Link;5.0
